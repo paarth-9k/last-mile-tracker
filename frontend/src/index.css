@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-marble-50 text-charcoal-900 antialiased selection:bg-gold selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight text-charcoal-900;
+  }
+
+  input, select, textarea {
+    @apply bg-marble-50 border-b border-marble-300 focus:border-charcoal-900 focus:outline-none transition-colors duration-300 py-2 px-1 font-sans text-sm;
+  }
+}
+
+@layer components {
+  .neo-card {
+    @apply bg-white border border-marble-200 shadow-neo rounded-sm p-6;
+  }
+  
+  .neo-btn-primary {
+    @apply bg-charcoal-900 text-white font-sans text-xs tracking-widest uppercase py-3 px-6 rounded-sm hover:bg-charcoal-800 transition-all duration-300 focus:ring-2 focus:ring-offset-2 focus:ring-charcoal-900;
+  }
+
+  .neo-btn-outline {
+    @apply border border-charcoal-900 text-charcoal-900 font-sans text-xs tracking-widest uppercase py-3 px-6 rounded-sm hover:bg-charcoal-900 hover:text-white transition-all duration-300;
+  }
+}
